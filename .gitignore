@@ -1,0 +1,12 @@
+node_modules/
+.wrangler/
+web/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.sqlite*
+*.log
+.DS_Store
+*.tsbuildinfo
+*.zip

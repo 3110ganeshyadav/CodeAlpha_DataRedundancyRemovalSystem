@@ -1,0 +1,33 @@
+{
+  "name": "codealpha-data-redundancy-removal-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ClearSift | CSV verification and duplicate prevention with a cloud database and a portable offline edition.",
+  "author": "Ganesh Yadav",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/verify.mjs tests/worker.mjs",
+    "typecheck": "tsc --noEmit",
+    "dev": "wrangler dev --local --config wrangler.jsonc",
+    "migrate": "wrangler d1 execute DB --local --config wrangler.jsonc --file drizzle/0001_records.sql"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "lucide-react": "1.31.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0",
+    "typescript": "5.9.3",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@cloudflare/workers-types": "4.20260515.1",
+    "fake-indexeddb": "6.2.4",
+    "wrangler": "4.92.0",
+    "miniflare": "4.20260515.0"
+  }
+}
