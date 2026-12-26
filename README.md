@@ -4,6 +4,13 @@
 
 ClearSift checks incoming records against one another and the database. It excludes repeated rows, separates uncertain matches for human review, and stores only verified records. Use the included examples to demonstrate the project without personal data.
 
+
+## Demo preview
+
+![ClearSift scanner with built-in fictional sample records](docs/demo.jpg)
+
+Download or clone this repository and open `START_HERE.html` locally to try the offline demo. The screenshot shows sample data, not a live production service.
+
 ## Start in one minute
 
 1. Extract the ZIP. On Windows, right-click the file and choose **Extract All**.
